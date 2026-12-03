@@ -7,7 +7,9 @@ description: "Want to connect? You can find me at the links below."
 ## About
 
 I’m a San Francisco–based 3× founder and currently founder & CTO at [restack](https://restack.io).
-I’ve been coding since I was 17. I spend my life training machine learning models, building high-performance infrastructure and distributed systems, creating AI software factories and teaching robots to do amazing things.
+On this personal technical blog, I write about my experience training machine learning models, building high-performance infrastructure and distributed systems, creating AI software factories and teaching robots to do amazing things.
+
+I invest in devtool and infra startups, lately in [boat.dev](https://boat.dev) and [glassflow.ai](https://glassflow.ai).
 
 Born in France, married to Priyanka, founder & CEO at [nubrain](https://nubrain.com), and often found traveling the world, sailing or flying, together.
 
